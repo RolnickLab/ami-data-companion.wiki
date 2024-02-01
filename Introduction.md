@@ -13,3 +13,8 @@ Images collected can be processed through AMI-DC, which has classifiers for the 
 
 ![sample image analyzed by AMI-DC](https://www.ceh.ac.uk/sites/default/files/inline-images/classifying-images-software-ami-trap_850px.jpg)
 
+### Project Partners
+
+Mila, Space for Life, UKCEH, Vermont Center for Ecostudies
+
+
