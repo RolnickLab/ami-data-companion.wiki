@@ -11,3 +11,5 @@ The AMI-DC was designed for the [AMI-trap](https://www.ceh.ac.uk/solutions/equip
 
 Images collected can be processed through AMI-DC, which has classifiers for the UK and Denmark, as well as Vermont, USA and Quebec, Canada. The AMI-DC detects all moths in the images and attempts to identify them to species, while providing the uncertainty of the predication. Each prediction can be reviewed by a user. All data, sampling-events and occurrences, can be exported for further analysis. 
 
+![sample image analyzed by AMI-DC](https://www.ceh.ac.uk/sites/default/files/inline-images/classifying-images-software-ami-trap_850px.jpg)
+
